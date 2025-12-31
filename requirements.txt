@@ -1,0 +1,3 @@
+PyQt6>=6.6.0
+google-generativeai>=0.3.0requests>=2.31.0
+python-dotenv>=1.0.0
